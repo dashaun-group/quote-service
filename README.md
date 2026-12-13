@@ -1,3 +1,5 @@
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/dashaun-group/quote-service/badge)](https://scorecard.dev/viewer/?uri=github.com/dashaun-group/quote-service) [![CodeQL](https://github.com/dashaun-group/quote-service/actions/workflows/codeql.yml/badge.svg)](https://github.com/dashaun-group/quote-service/actions/workflows/codeql.yml) [![Known Vulnerabilities](https://snyk.io/test/github/dashaun-group/quote-service/badge.svg)](https://snyk.io/test/github/dashaun-group/quote-service) [![Security Policy](https://img.shields.io/badge/Security-Policy-blue?logo=github)](https://github.com/dashaun-group/quote-service/security/policy)
+
 quote-service: Generates insurance quotes.
 
 Part of the demo platform: Java 8, Spring Boot 2.7.0, Spring Cloud 2021.0.3.
