@@ -15,7 +15,7 @@
     <name>quote-service</name>
     <description>Generates insurance quotes</description>
     <properties>
-        <java.version>11</java.version>
+        <java.version>17</java.version>
     </properties>
     <dependencyManagement>
         <dependencies>
